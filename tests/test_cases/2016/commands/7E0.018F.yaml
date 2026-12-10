@@ -1,0 +1,11 @@
+command_id: 7E0.018F
+test_cases:
+- expected_values:
+    PM11_ACTIVE: 0
+    PM11_OUT: 0
+    PM11_OUT_SUP: 0
+    PM11_REGEN: 0
+    PM11_STAT_SUP: 0
+    PM21_OUT_SUP: 0
+    PM21_STAT_SUP: 0
+  response: 7E806418F00000000

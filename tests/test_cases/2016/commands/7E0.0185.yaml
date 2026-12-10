@@ -1,0 +1,8 @@
+command_id: 7E0.0185
+test_cases:
+- expected_values:
+    NWI_TIME_SUP: 0
+    REAG_DEMD_SUP: 0
+    REAG_LVL_SUP: 0
+    REAG_RATE_SUP: 0
+  response: '7E803418500'
