@@ -1,0 +1,10 @@
+command_id: 7E0.0194
+test_cases:
+- expected_values:
+    EGR_TIME_SUP: 0
+    MON_SYS_TIME_SUP: 0
+    NOX_WARN_ACT_SUP: 0
+    REAG_CON_TIME_SUP: 0
+    REAG_DOSE_TIME_SUP: 0
+    REAG_QUAL_TIME_SUP: 0
+  response: '7E803419400'
